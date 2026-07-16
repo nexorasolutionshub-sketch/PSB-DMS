@@ -1,0 +1,6 @@
+{
+  "name": "Police Special Branch Document Management System",
+  "description": "Secure inward and outward document registry system specifically designed for the Police Special Branch, optimized for speed, reliability, and dual-language (Sinhala/English) operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
